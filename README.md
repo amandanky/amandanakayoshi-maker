@@ -1,2 +1,2 @@
 # amandanakayoshi-maker
-Eu
+Still learning
